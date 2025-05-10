@@ -15,6 +15,7 @@
 
 ## Clone your Wiki so you can edit it locally.
 - This is a separate project from your code 
+<details>
 <summary>copy paste "Clone this wiki locally" to clone locally</summary>
 <a href="https://github.com/GSD8/UW330BPresentation/blob/main/images/wiki/WikiCloneLink.png" target="_blank" rel="noopener noreferrer">image</a>
 </details>
