@@ -16,11 +16,12 @@
 ## Clone your Wiki so you can edit it locally.
 - This is a separate github repository from your code 
 <details>
-<summary>1. copy paste "Clone this wiki locally" to clone locally
+<summary>1. copy paste "Clone this wiki locally" to clone locally<br>
 - The wiki repository just adds ".wiki" to your main repository name
 </summary>
 <a href="https://github.com/GSD8/UW330BPresentation/blob/main/images/wiki/WikiCloneLink.png" target="_blank" rel="noopener noreferrer">image</a>
 </details>
+
 ```bash
 git clone https://github.com/<username>/<repository>.wiki.git
 ```
