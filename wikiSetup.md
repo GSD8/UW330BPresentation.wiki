@@ -4,22 +4,27 @@
 
 1. Click on the Wiki tab in your repository's navigation bar.
 
+![image of first page on main repo]("https://github.com/GSD8/UW330BPresentation/blob/main/images/wiki/WikiFirstPage.png")
+
+
 <details>
 <summary>2. Click "Create the first page" if it is a new Wiki.</summary>
 <a href="https://github.com/GSD8/UW330BPresentation/blob/main/images/wiki/WikiFirstPage.png" target="_blank" rel="noopener noreferrer">image</a>
+![image of first page on wiki](/images/wikiSetup/WikiFirstPage.png")
 </details>
+
+
 
 <details>
 <summary>3. Create your first page and "Save Page" to save the Wiki to your repo.</summary>
-<a href="https://github.com/GSD8/UW330BPresentation/blob/main/images/wiki/WikiSavePage.png" target="_blank" rel="noopener noreferrer">images/wiki/WikiSavePage.png</a>
+<a href="https://github.com/GSD8/UW330BPresentation/blob/main/images/wiki/WikiSavePage.png" target="_blank" rel="noopener noreferrer">image</a>
 </details>
-4. You can create additional pages on line or Clone your Wiki for editing locally.
+4. You can create additional pages on-line or Clone your Wiki for editing locally.
 
 ## Clone your Wiki so you can edit it locally.
 - This is a separate project from your code 
-- 
 <summary>copy paste "Clone this wiki locally" to clone locally</summary>
-<a href="https://github.com/GSD8/UW330BPresentation/blob/main/images/wiki/WikiCloneLink.png" target="_blank" rel="noopener noreferrer">images/wiki/WikiCloneLink.png</a>
+<a href="https://github.com/GSD8/UW330BPresentation/blob/main/images/wiki/WikiCloneLink.png" target="_blank" rel="noopener noreferrer">image</a>
 </details>
 
 - i.e. https://github.com/GSD8/UW330BPresentation.wiki.git
