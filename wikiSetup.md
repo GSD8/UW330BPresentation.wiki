@@ -14,16 +14,17 @@
 4. You can create additional pages on-line or Clone your Wiki for editing locally.
 
 ## Clone your Wiki so you can edit it locally.
-- This is a separate project from your code 
+- This is a separate github repository from your code 
 <details>
-<summary>copy paste "Clone this wiki locally" to clone locally</summary>
+<summary>1. copy paste "Clone this wiki locally" to clone locally
+- The wiki repository just adds ".wiki" to your main repository name
+</summary>
 <a href="https://github.com/GSD8/UW330BPresentation/blob/main/images/wiki/WikiCloneLink.png" target="_blank" rel="noopener noreferrer">image</a>
 </details>
-- The wiki repository just adds ".wiki" to your main repository name
 ```bash
 git clone https://github.com/<username>/<repository>.wiki.git
 ```
-- Commit and Push changes like any other GitHub Repository except there are no branches and no pull requests.
+2. Commit and Push changes like any other GitHub Repository except there are no branches and no pull requests.
 
 ## Use Markdown 
  - [Markdown Basic Syntax](https://www.markdownguide.org/basic-syntax/)
